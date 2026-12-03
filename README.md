@@ -10,11 +10,11 @@ This repository documents my personal homelab setup; hardware, software, network
   - **RAM:** `16 GB`  
   - **OS:** `AlmaLinux`
 
-- **Personal Desktop** (AI Backend / LM Studio Host)  
+- **Personal Desktop** (AI Backend / Unsloth Studio Host)
   - **CPU:** `AMD Ryzen 7 7800X3D`  
   - **GPU:** `AMD Radeon RX 9070 XT`  
   - **RAM:** `32 GB`
-  - **OS:** `Windows 10 IoT Enterprise LTSC`
+  - **OS:** `Fedora KDE Plasma`
 
 - **Router** (Gateway / Network Core)
   - **Model:** `GL.iNet GL-MT6000 (Flint 2)`
@@ -113,8 +113,8 @@ This repository documents my personal homelab setup; hardware, software, network
         <td>Robust, local-first PDF manipulation suite</td>
     </tr>
     <tr>
-        <td><img width="32" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/open-webui.png"></td>
-        <td><a href="https://openwebui.com/">Open WebUI</a></td>
-        <td>Extensible AI interface connected to a remote LM Studio backend</td>
+        <td><img width="32" src="https://imgs.search.brave.com/xciKpNaslqB4CWgJFIKMcUkw1BQXdiHmHb027u0Xa9U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9nZXR1/bWJyZWwuZ2l0aHVi/LmlvL3VtYnJlbC1h/cHBzLWdhbGxlcnkv/ZmxhdG5vdGVzL2lj/b24uc3Zn"></td>
+        <td><a href="https://github.com/dullage/flatnotes">flatnotes</a></td>
+        <td>Flat-file markdown note-taking app</td>
     </tr>
 </table>

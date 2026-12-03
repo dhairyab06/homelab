@@ -55,10 +55,10 @@
           slug: default
 
 - Utilities:
-    - Open WebUI:
-        icon: open-webui.png
+    - flatnotes:
+        icon: flatnotes.png
         href: http://10.0.0.207:3004
-        description: Local AI (Desktop GPU)
+        description: Markdown Note Taking
     - BentoPDF:
         icon: bentopdf.png
         href: http://10.0.0.207:3005

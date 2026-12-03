@@ -108,13 +108,13 @@ This repository documents my personal homelab setup; hardware, software, network
         <th>Description</th>
     </tr>
     <tr>
+        <td><img width="32" src="https://imgs.search.brave.com/-6xtswZo4DJgdrmwTDWowDSr7VyS4trAPhjhfbsjPzo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/anNkZWxpdnIubmV0/L2doL2hvbWFyci1s/YWJzL2Rhc2hib2Fy/ZC1pY29ucy93ZWJw/L2ZsYXRub3Rlcy53/ZWJw"></td>
+        <td><a href="https://github.com/dullage/flatnotes">flatnotes</a></td>
+        <td>Flat-file markdown note-taking app</td>
+    </tr>
+    <tr>
         <td><img width="32" src="https://raw.githubusercontent.com/YunoHost/apps/main/logos/bentopdf.png"></td>
         <td><a href="https://www.bentopdf.com/">BentoPDF</a></td>
         <td>Robust, local-first PDF manipulation suite</td>
-    </tr>
-    <tr>
-        <td><img width="32" src="https://imgs.search.brave.com/xciKpNaslqB4CWgJFIKMcUkw1BQXdiHmHb027u0Xa9U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9nZXR1/bWJyZWwuZ2l0aHVi/LmlvL3VtYnJlbC1h/cHBzLWdhbGxlcnkv/ZmxhdG5vdGVzL2lj/b24uc3Zn"></td>
-        <td><a href="https://github.com/dullage/flatnotes">flatnotes</a></td>
-        <td>Flat-file markdown note-taking app</td>
     </tr>
 </table>

@@ -1,0 +1,14 @@
+services:
+  flatnotes:
+    image: dullage/flatnotes:v5
+    container_name: flatnotes
+    restart: unless-stopped
+    ports:
+      - "3004:8080"
+    environment:
+      - FLATNOTES_AUTH_TYPE=password
+      - FLATNOTES_USERNAME=
+      - FLATNOTES_PASSWORD=
+      - FLATNOTES_SECRET_KEY=
+    volumes:
+      - /home/dhruv/homelab/my_notes:/data:z

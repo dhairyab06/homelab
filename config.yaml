@@ -1,0 +1,23 @@
+server:
+  cacheDir: /home/filebrowser/data/tmp
+  sources:
+    - path: /srv/Downloads
+      name: Downloads
+      config:
+        defaultEnabled: true
+    - path: /srv/Pictures
+      name: Pictures
+      config:
+        defaultEnabled: true
+    - path: /srv/Videos
+      name: Videos
+      config:
+        defaultEnabled: true
+    - path: /srv/qbittorrent
+      name: qBittorrent
+      config:
+        defaultEnabled: true
+    - path: /srv/homelab
+      name: Homelab
+      config:
+        defaultEnabled: true

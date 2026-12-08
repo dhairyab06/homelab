@@ -1,0 +1,15 @@
+services:
+  filebrowser:
+    image: ghcr.io/gtsteffaniak/filebrowser:stable
+    container_name: filebrowser
+    user: "0:0"
+    ports:
+      - "8081:80"
+    volumes:
+      - /home/dhruv/Downloads:/srv/Downloads:z
+      - /home/dhruv/Pictures:/srv/Pictures:z
+      - /home/dhruv/Videos:/srv/Videos:z
+      - /home/dhruv/qbittorrent/downloads:/srv/qbittorrent:z
+      - /home/dhruv/homelab:/srv/homelab:z
+      - /home/dhruv/homelab/filebrowser-quantum:/home/filebrowser/data:Z
+    restart: unless-stopped

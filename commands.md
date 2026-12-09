@@ -17,7 +17,7 @@ nvidia-smi
 
 ```bash
 sudo dnf install -y dnf-plugins-core
-sudo dnf config-manager --add-repo [https://download.docker.com/linux/centos/docker-ce.repo](https://download.docker.com/linux/centos/docker-ce.repo)
+sudo dnf config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
 sudo dnf install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
 sudo systemctl enable --now docker
 ```
@@ -60,7 +60,7 @@ docker compose up -d
 ### NVIDIA Container Toolkit
 
 ```bash
-curl -s -L [https://nvidia.github.io/libnvidia-container/stable/rpm/nvidia-container-toolkit.repo](https://nvidia.github.io/libnvidia-container/stable/rpm/nvidia-container-toolkit.repo) | \
+curl -s -L https://nvidia.github.io/libnvidia-container/stable/rpm/nvidia-container-toolkit.repo | \
   sudo tee /etc/yum.repos.d/nvidia-container-toolkit.repo
 sudo dnf install -y nvidia-container-toolkit
 sudo nvidia-ctk runtime configure --runtime=docker

@@ -78,3 +78,36 @@ sudo firewall-cmd --permanent --add-port=8080/tcp
 sudo firewall-cmd --permanent --add-port=61208/tcp
 sudo firewall-cmd --reload
 ```
+
+---
+
+### FileBrowser Quantum Config
+
+```bash
+mkdir -p /home/dhruv/homelab/filebrowser-quantum
+sudo tee /home/dhruv/homelab/filebrowser-quantum/config.yaml > /dev/null << 'EOF'
+server:
+  cacheDir: /home/filebrowser/data/tmp
+  sources:
+    - path: /srv/Downloads
+      name: Downloads
+      config:
+        defaultEnabled: true
+    - path: /srv/Pictures
+      name: Pictures
+      config:
+        defaultEnabled: true
+    - path: /srv/Videos
+      name: Videos
+      config:
+        defaultEnabled: true
+    - path: /srv/qbittorrent
+      name: qBittorrent
+      config:
+        defaultEnabled: true
+    - path: /srv/homelab
+      name: Homelab
+      config:
+        defaultEnabled: true
+EOF
+```

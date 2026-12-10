@@ -33,16 +33,6 @@ This repository documents my personal homelab setup; hardware, software, network
         <th>Description</th>
     </tr>
     <tr>
-        <td><img width="32" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/homepage.png"></td>
-        <td><a href="https://gethomepage.dev/">Homepage</a></td>
-        <td>Central dashboard for service monitoring and links</td>
-    </tr>
-    <tr>
-        <td><img width="32" src="https://dashboard.snapcraft.io/site_media/appmedia/2024/05/glances-logo.png"></td>
-        <td><a href="https://nicolargo.github.io/glances/">Glances</a></td>
-        <td>Real-time system monitoring tool providing data for dashboard charts</td>
-    </tr>
-    <tr>
         <td><img width="32" src="https://www.vectorlogo.zone/logos/docker/docker-tile.svg"></td>
         <td><a href="https://www.docker.com/">Docker</a></td>
         <td>Industry-standard container engine running on Fedora</td>
@@ -53,19 +43,29 @@ This repository documents my personal homelab setup; hardware, software, network
         <td>Container management UI (running via Docker)</td>
     </tr>
     <tr>
-        <td><img width="32" src="https://raw.githubusercontent.com/louislam/uptime-kuma/master/public/icon.png"></td>
-        <td><a href="https://uptime.kuma.pet/">Uptime Kuma</a></td>
-        <td>Self-hosted monitoring tool for real-time service and website uptime</td>
-    </tr>
-    <tr>
         <td><img width="32" src="https://tailscale.gallerycdn.vsassets.io/extensions/tailscale/vscode-tailscale/1.1.0/1759776117386/Microsoft.VisualStudio.Services.Icons.Default"></td>
         <td><a href="https://tailscale.com/">Tailscale</a></td>
         <td>Secure mesh VPN for remote access to the homelab network</td>
     </tr>
     <tr>
+        <td><img width="32" src="https://raw.githubusercontent.com/louislam/uptime-kuma/master/public/icon.png"></td>
+        <td><a href="https://uptime.kuma.pet/">Uptime Kuma</a></td>
+        <td>Self-hosted monitoring tool for real-time service and website uptime</td>
+    </tr>
+    <tr>
+        <td><img width="32" src="https://dashboard.snapcraft.io/site_media/appmedia/2024/05/glances-logo.png"></td>
+        <td><a href="https://nicolargo.github.io/glances/">Glances</a></td>
+        <td>Real-time system monitoring tool providing data for dashboard charts</td>
+    </tr>
+    <tr>
         <td><img width="32" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/speedtest-tracker.png"></td>
         <td><a href="https://github.com/alexjustesen/speedtest-tracker">Speedtest</a></td>
         <td>Network performance monitoring via Ookla CLI integration</td>
+    </tr>
+    <tr>
+        <td><img width="32" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/homepage.png"></td>
+        <td><a href="https://gethomepage.dev/">Homepage</a></td>
+        <td>Central dashboard for service monitoring and links</td>
     </tr>
 </table>
 

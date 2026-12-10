@@ -10,7 +10,7 @@
         widget:
           type: jellyfin
           url: http://10.0.0.207:8096
-          key:
+          key: 
           version: 2
 
 - Staging:
@@ -60,15 +60,26 @@
         description: PDF Manipulation Tools
 
 - Network Status:
-    - Speedtest:
+    - AdGuard Home:
+        icon: adguard-home.png
+        href: http://10.0.0.1:3000
+        description: DNS Ad Blocker
+        widget:
+          type: adguard
+          url: http://10.0.0.1:3000
+          username: 
+          password: 
+    - Speedtest Tracker:
         icon: speedtest-tracker.png
         href: http://10.0.0.207:3003
+        description: Speedtest Telemetry
         widget:
           type: speedtest
           url: http://10.0.0.207:3003
     - Tailscale:
         icon: tailscale.png
         href: https://login.tailscale.com/admin/machines
+        description: Mesh VPN
         widget:
           type: tailscale
           deviceid: 

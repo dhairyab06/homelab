@@ -1,7 +1,7 @@
 # My Homelab
 
 ## Overview  
-This repository documents my personal homelab setup; hardware, software, network services, and media management tools. It helps me keep track of configurations, automation, and deployment.
+This repository documents my personal homelab setup: hardware, software, network services, and media management tools. It helps me keep track of configurations, automation, and deployment.
 
 ## Hardware  
 - **SFF PC** (Host)  
@@ -78,7 +78,7 @@ This repository documents my personal homelab setup; hardware, software, network
         <th>Description</th>
     </tr>
     <tr>
-        <td><img width="32" src="https://imgs.search.brave.com/yHziaFTGQPNDL3mjeG9f9e7BxfyvfdsbwSGYhFeaQyQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/anNkZWxpdnIubmV0/L2doL2hvbWFyci1s/YWJzL2Rhc2hib2Fy/ZC1pY29ucy93ZWJw/L2ZpbGVicm93c2Vy/LXF1YW50dW0ud2Vi/cA"></td>
+        <td><img width="32" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/filebrowser-quantum.webp"></td>
         <td><a href="https://filebrowser.org/">FileBrowser Quantum</a></td>
         <td>Web-based file manager for remote access to local storage</td>
     </tr>
@@ -108,7 +108,7 @@ This repository documents my personal homelab setup; hardware, software, network
         <th>Description</th>
     </tr>
     <tr>
-        <td><img width="32" src="https://imgs.search.brave.com/-6xtswZo4DJgdrmwTDWowDSr7VyS4trAPhjhfbsjPzo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/anNkZWxpdnIubmV0/L2doL2hvbWFyci1s/YWJzL2Rhc2hib2Fy/ZC1pY29ucy93ZWJw/L2ZsYXRub3Rlcy53/ZWJw"></td>
+        <td><img width="32" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/flatnotes.webp"></td>
         <td><a href="https://github.com/dullage/flatnotes">flatnotes</a></td>
         <td>Flat-file markdown note-taking app</td>
     </tr>

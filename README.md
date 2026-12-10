@@ -35,7 +35,7 @@ This repository documents my personal homelab setup; hardware, software, network
     <tr>
         <td><img width="32" src="https://www.vectorlogo.zone/logos/docker/docker-tile.svg"></td>
         <td><a href="https://www.docker.com/">Docker</a></td>
-        <td>Industry-standard container engine running on Fedora</td>
+        <td>Industry-standard container runtime engine</td>
     </tr>
     <tr>
         <td><img width="32" src="https://cdn.jsdelivr.net/gh/selfhst/icons/png/dockhand.png"></td>

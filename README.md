@@ -24,7 +24,7 @@ This repository documents my personal homelab setup; hardware, software, network
   - **NVMe:** `2 x 500 GB` (System/Cache)
   - **NVMe:** `1 x 2 TB` (High-speed Storage)
 
-## Network and Infrastructure
+## Core Infrastructure & Monitoring
 
 <table>
     <tr>
@@ -69,7 +69,7 @@ This repository documents my personal homelab setup; hardware, software, network
     </tr>
 </table>
 
-## Media and File Management
+## Storage & Media
 
 <table>
     <tr>
@@ -99,7 +99,7 @@ This repository documents my personal homelab setup; hardware, software, network
     </tr>
 </table>
 
-## Productivity and Tools
+## Personal Utilities
 
 <table>
     <tr>

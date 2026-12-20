@@ -111,3 +111,11 @@ server:
         defaultEnabled: true
 EOF
 ```
+
+---
+
+### Yamtrack Config
+
+```bash
+mkdir -p /home/dhruv/homelab/yamtrack/db /home/dhruv/homelab/yamtrack/redis
+```

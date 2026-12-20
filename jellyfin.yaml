@@ -15,8 +15,8 @@ services:
               count: all
               capabilities: [gpu]
     volumes:
-      - /home/dhruv/jellyfin/config:/config:Z
-      - /home/dhruv/jellyfin/cache:/cache:Z
+      - /home/dhruv/homelab/jellyfin/config:/config:Z
+      - /home/dhruv/homelab/jellyfin/cache:/cache:Z
       - /home/dhruv/Videos/Movies:/data/movies:z
       - /home/dhruv/Videos/Shows:/data/tvshows:z
     restart: unless-stopped

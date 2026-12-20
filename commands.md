@@ -101,10 +101,6 @@ server:
       name: Videos
       config:
         defaultEnabled: true
-    - path: /srv/qbittorrent
-      name: qBittorrent
-      config:
-        defaultEnabled: true
     - path: /srv/homelab
       name: Homelab
       config:

@@ -93,6 +93,11 @@ This repository documents my personal homelab setup: hardware, software, network
         <td>Media server for streaming content</td>
     </tr>
     <tr>
+        <td><img width="32" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/yamtrack.svg"></td>
+        <td><a href="https://github.com/FuzzyGrim/Yamtrack">Yamtrack</a></td>
+        <td>Self-hosted media tracker for movies, TV shows, anime, games, books, and more</td>
+    </tr>
+    <tr>
         <td><img width="32" src="https://raw.githubusercontent.com/walkxcode/dashboard-icons/master/png/qbittorrent.png"></td>
         <td><a href="https://www.qbittorrent.org/">qBittorrent</a></td>
         <td>Advanced BitTorrent client with built-in search and RSS automation</td>

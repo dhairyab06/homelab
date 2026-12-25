@@ -12,10 +12,6 @@
           url: http://10.0.0.207:8096
           key: 
           version: 2
-    - Yamtrack:
-        icon: yamtrack.png
-        href: http://10.0.0.207:8700
-        description: Media Tracker
 
 - Staging:
     - FileBrowser Quantum:
@@ -62,6 +58,10 @@
         icon: bentopdf.png
         href: http://10.0.0.207:3005
         description: PDF Manipulation Tools
+    - Yamtrack:
+        icon: yamtrack.png
+        href: http://10.0.0.207:8700
+        description: Media Tracker
 
 - Network Status:
     - AdGuard Home:
